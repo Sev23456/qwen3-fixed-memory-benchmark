@@ -8,7 +8,7 @@
 
 1. Скачайте [Qwen3-4B-Base.f16.gguf](https://huggingface.co/mradermacher/Qwen3-4B-Base-GGUF/blob/main/Qwen3-4B-Base.f16.gguf) и [Qwen3-14B-Base.IQ4_XS.gguf](https://huggingface.co/mradermacher/Qwen3-14B-Base-GGUF/blob/main/Qwen3-14B-Base.IQ4_XS.gguf) в корень репозитория.
 2. Распакуйте Windows-сборку [llama.cpp b9360](https://github.com/ggml-org/llama.cpp/releases/tag/b9360) для CUDA 13.1 и архив с библиотеками CUDA в папку bin.
-3. Распакуйте [WikiText-2 Raw v1](https://huggingface.co/datasets/ggml-org/ci/resolve/main/wikitext-2-raw-v1.zip) в папку data. Тестовый файл должен находиться по пути data/wikitext-2-raw/wiki.test.raw.
+Тестовый файл [WikiText-2 Raw v1](data/wikitext-2-raw/wiki.test.raw) входит в репозиторий. Его происхождение и лицензия указаны в [ATTRIBUTION.md](data/wikitext-2-raw/ATTRIBUTION.md).
 
 ## Запуск из корня репозитория
 

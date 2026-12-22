@@ -1,7 +1,11 @@
 __pycache__/
 *.pyc
 /bin/
-/data/
+/data/*
+!/data/wikitext-2-raw/
+/data/wikitext-2-raw/*
+!/data/wikitext-2-raw/wiki.test.raw
+!/data/wikitext-2-raw/ATTRIBUTION.md
 /raw/
 *.gguf
 *.zip
