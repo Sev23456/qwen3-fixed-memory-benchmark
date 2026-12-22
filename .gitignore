@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+/bin/
+/data/
+/raw/
+*.gguf
+*.zip
+/summary.json
+/qwen3_fixed_memory_results.csv
